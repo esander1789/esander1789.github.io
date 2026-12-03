@@ -25,7 +25,7 @@ sitemap: false
 - [A Computer-Assisted Study of Red Coral Population Dynamics](/files/KKSW22.pdf). Sayomi Kamimoto†, Hye Kyung Kim\*, Evelyn Sander, and Thomas Wanner. Pure and Applied Functional Analysis, 2022. (PDF, 31 pages)
 - [Equilibrium validation for triblock copolymers via inverse norm bounds for fourth-order elliptic operators](/files/RSW22.pdf). Peter Rizzi†, Evelyn Sander, and Thomas Wanner. Communications in Nonlinear Science and Numerical Simulation, 2022. (PDF, 27 pages)
 - [Birkhoff Averages and the Breakdown of Invariant Tori in Volume-Preserving Maps](/files/SM21.pdf). Evelyn Sander and James D. Meiss. Physica D, 2021. (PDF, 20 pages)
-- [Equilibrium Validation in Models for Pattern Formation Based on Sobolev Embeddings](/files/SW20.pdf). Evelyn Sander and Thomas Wanner. Discrete and Continuous Dynamical Systems Series B, 2021. (PDF, 30 pages)
+- [Equilibrium Validation in Models for Pattern Formation Based on Sobolev Embeddings](/files/SW21.pdf). Evelyn Sander and Thomas Wanner. Discrete and Continuous Dynamical Systems Series B, 2021. (PDF, 30 pages)
 - [Modeling Dynamical Systems for 3D Printing](/files/LST20.pdf). Stephen K. Lucas, Evelyn Sander, and Laura Taalman. AMS Notices, 2020. (PDF, 14 pages)
 - [Birkhoff Averages and Rotational Invariant Circles for Area-Preserving Maps](/files/SM20.pdf). Evelyn Sander and James D. Meiss. Physica D, 2020. (PDF, 19 pages)
 - [An entry in the 3D Printing section](/files/D20.pdf). Evelyn Sander (Edited by Diana Davis). Illustrating Mathematics, 2020. (PDF, 1 page)
