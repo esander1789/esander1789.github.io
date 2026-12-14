@@ -40,7 +40,7 @@ sitemap: false
 - [Measuring quasiperiodicity](/files/DDSSSWY16.pdf). Suddhasattwa Das†, Chris B. Dock\*, Yoshitaka Saiki, Martin Salgado-Flores\*, Evelyn Sander, Jin Wu\*, and James A. Yorke. Europhysics Letters, 2016. (PDF, 9 pages)
 - [Chaos and its manifestations](/files/SY15b.pdf). Evelyn Sander and James A. Yorke. SIAM News, 2015. (PDF, 4 pages)
 - [The many facets of chaos](/files/SY15a.pdf). Evelyn Sander and James A. Yorke. International Journal of Bifurcation and Chaos, 2015. (PDF, 15 pages)
-- [Branch interactions and long-term dynamics for the diblock copolymer model in one dimension](/files/JSW13.pdf). Ian Johnson\*, Evelyn Sander, and Thomas Wanner. Discrete and Continuous Dynamical Systems- Series A, 2013. (PDF, 35 pages)
+- [Branch interactions and long-term dynamics for the diblock copolymer model in one dimension](/files/JSW13.pdf). Ian Johnson\*, Evelyn Sander, and Thomas Wanner. Discrete and Continuous Dynamical Systems - Series A, 2013. (PDF, 35 pages)
 - [A period-doubling cascade precedes chaos for planar maps](/files/SY13.pdf). Evelyn Sander and James A. Yorke. Chaos, 2013. (PDF, 9 pages)
 - [Pattern formation in a mixed local and nonlocal reaction-diffusion system](/files/TS12.pdf). Richard Tatum† and Evelyn Sander. Electronic Journal of Differential Equations, 2012. (PDF, 30 pages)
 - [Connecting period-doubling cascades to chaos](/files/SY12.pdf). Evelyn Sander and James A. Yorke. International Journal of Bifurcation and Chaos, 2012. (PDF, 16 pages)
@@ -51,7 +51,7 @@ sitemap: false
 - [Period-doubling cascades for large perturbations of Henon families](/files/SY09b.pdf). Evelyn Sander and James A. Yorke. Journal of Fixed Point Theory and Applications, 2009. (PDF, 11 pages)
 - [Explosions in dimensions one through three](/files/ASY07.pdf). Kathleen T. Alligood, Evelyn Sander, and James A. Yorke. Rendiconti del Seminario Matematico, Torino, 2007. (PDF, 20 pages)
 - [Complex transient patterns on the disk](/files/DSW06.pdf). Jonathan P. Desi\*, Evelyn Sander and Thomas Wanner. Discrete and Continuous Dynamical Systems, Series A, 2006. (PDF, 30 pages)
-- [Three-dimensional crisis: Crossing bifurcations and unstable dimension variability](/files/ASY06.pdf). Kathleen T. Alligood, Evelyn Sander, and James A. Yorke. Phys. Rev. Lett., 2006. (PDF, 4 pages)
+- [Crossing bifurcations and unstable dimension variability](/files/ASY06.pdf). Kathleen T. Alligood, Evelyn Sander, and James A. Yorke. Phys. Rev. Lett., 2006. (PDF, 4 pages)
 - [Dynamics of noninvertibility in delay equations](/files/SBSS05.pdf). Ernest Barreto, Evelyn Sander, Steven J. Schiff, and Paul So. Discrete and Continuous Dynamical Systems, 2005. (PDF, 10 pages)
 - [The structure of synchronization sets for noninvertible systems](/files/JS04.pdf). Krešimir Josić and Evelyn Sander. Chaos, 2004. (PDF, 14 pages)
 - [Pattern formation in a nonlinear model for animal coats](/files/SW03.pdf). Evelyn Sander and Thomas Wanner. Journal of Differential Equations, 2003. (PDF, 32 pages)
@@ -60,7 +60,7 @@ sitemap: false
 - [Limits to the experimental detection of nonlinear synchrony](/files/SBJSS02.pdf). Paul So, Ernest Barreto, Krešimir Josić, Evelyn Sander, and Steven J. Schiff. Physical Review E, 2002. (PDF, 5 pages)
 - [Homoclinic tangles for noninvertible maps](/files/S00.pdf). Evelyn Sander. Nonlinear Analysis, 2000. (PDF, 18 pages)
 - [Unexpectedly Linear Behavior for the Cahn–Hilliard Equation](/files/SW00.pdf). Evelyn Sander and Thomas Wanner. SIAM Journal on Applied Mathematics, 2000. (PDF, 21 pages)
-- [Hyperbolic sets for noninvertible maps and relations](/files/S99.pdf). Evelyn Sander. Discrete and Continuous Dynamical Systems- Series A, 1999. (PDF, 19 pages)
+- [Hyperbolic sets for noninvertible maps and relations](/files/S99.pdf). Evelyn Sander. Discrete and Continuous Dynamical Systems - Series A, 1999. (PDF, 19 pages)
 - [Monte Carlo simulations for spinodal decomposition](/files/SW99.pdf). Evelyn Sander and Thomas Wanner. Journal of Statistical Physics, 1999. (PDF, 24 pages)
 - [Hyperbolic Sets for Noninvertible Maps and Relations](/files/S96.pdf). Evelyn Sander. PhD Thesis, 1996. (PDF, 84 pages)
 - [Fractals and fractal correlations](/files/cip94/ciptext.pdf). Evelyn Sander, Leonard M. Sander, and Robert M. Ziff. Computers in Physics, 1994. (PDF, 6 pages)
@@ -82,7 +82,7 @@ See [Archived Student Theses and Projects](/archived/theses/).
 
 ## Other files
 
-- [Alternate copy of Three-dimensional crisis: Crossing Bifurcations and Unstable Dimension Variability, Physical Review Letters 96 (2006)](/files/ASY03.pdf) (PDF, 4 pages)
+- [Alternate copy of Crossing Bifurcations and Unstable Dimension Variability, Physical Review Letters 96 (2006)](/files/ASY03.pdf) (PDF, 4 pages)
 - [Complex Transient Patterns on the Disk (preprint)](/files/DSW00.pdf) (PDF, 31 pages)
 - [A Computer-Assisted Study of Red Coral Population Dynamics, proof version](/files/KKSW22pre.pdf) (PDF, 31 pages)
 - [The Many Facets of Chaos, alternate version](/files/SY15a-alternate.pdf) (PDF, 15 pages)
